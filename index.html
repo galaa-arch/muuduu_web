@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Бетон Хашаа — [Компанийн нэр]</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="8" height="8" rx="1" fill="currentColor" opacity="0.9"/>
+          <rect x="13" y="1" width="8" height="8" rx="1" fill="currentColor" opacity="0.5"/>
+          <rect x="1" y="13" width="8" height="8" rx="1" fill="currentColor" opacity="0.5"/>
+          <rect x="13" y="13" width="8" height="8" rx="1" fill="currentColor" opacity="0.9"/>
+        </svg>
+        <span>[Компанийн нэр]</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Үйлчилгээ</a></li>
+        <li><a href="#gallery">Галерей</a></li>
+        <li><a href="#about">Бидний тухай</a></li>
+        <li><a href="#contact">Холбоо барих</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Үнийн санал авах</a>
+      <button class="hamburger" id="hamburger" aria-label="Цэс нээх">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-texture" aria-hidden="true"></div>
+    <div class="hero-container">
+      <div class="hero-left">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          [Хот/Аймаг] · Мэргэжлийн бетон хашаа
+        </div>
+        <h1 class="hero-title">
+          <span class="title-line-1">БАТ БӨХ</span>
+          <span class="title-line-2">БЕТОН</span>
+          <span class="title-line-3">ХАШАА</span>
+        </h1>
+        <p class="hero-body">
+          Таны өмчийг хамгаалах найдвартай, удаан эдэлгээтэй бетон хашаа. Мэргэжлийн баг, баталгаат чанар.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            Үнийн санал авах
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#gallery" class="btn btn-ghost">Ажлын жишээ үзэх</a>
+        </div>
+      </div>
+      <div class="hero-right" aria-hidden="true">
+        <div class="fence-visual">
+          <div class="fence-post fence-post-left"></div>
+          <div class="fence-panels">
+            <div class="panel panel-1"></div>
+            <div class="panel-gap"></div>
+            <div class="panel panel-2"></div>
+            <div class="panel-gap"></div>
+            <div class="panel panel-3"></div>
+            <div class="panel-gap"></div>
+            <div class="panel panel-4"></div>
+          </div>
+          <div class="fence-post fence-post-right"></div>
+          <div class="fence-shadow"></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-n">500<span class="stat-plus">+</span></span>
+        <span class="stat-l">Дууссан төсөл</span>
+      </div>
+      <div class="stat-sep" aria-hidden="true"></div>
+      <div class="stat-item">
+        <span class="stat-n">10<span class="stat-plus">+</span></span>
+        <span class="stat-l">Жилийн туршлага</span>
+      </div>
+      <div class="stat-sep" aria-hidden="true"></div>
+      <div class="stat-item">
+        <span class="stat-n">100<span class="stat-plus">%</span></span>
+        <span class="stat-l">Баталгаат чанар</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line" aria-hidden="true"></span>
+        <span>Үйлчилгээ</span>
+      </div>
+      <div class="services-header">
+        <h2>Бид юу хийдэг вэ?</h2>
+        <p>Орон сууц, байгууллага, аж үйлдвэрийн объектод зориулсан бүх төрлийн бетон хашаа</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-num">01</div>
+          <div class="service-content">
+            <h3>Орон сууцны хашаа</h3>
+            <p>Гэр, байшингийн орчныг хамгаалах загварлаг бетон хашаа. Олон загвараас сонгох боломжтой.</p>
+            <ul class="service-tags">
+              <li>Өндөр бат бэх</li>
+              <li>Цаг агаарт тэсвэртэй</li>
+              <li>Загварын олон сонголт</li>
+            </ul>
+          </div>
+          <div class="service-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+        <div class="service-card service-featured">
+          <div class="service-badge">Эрэлттэй</div>
+          <div class="service-num">02</div>
+          <div class="service-content">
+            <h3>Аж ахуйн хашаа</h3>
+            <p>Компани, байгууллагын нутаг дэвсгэрийг найдвартай хамгаалах хүнд даацын бетон хашаа.</p>
+            <ul class="service-tags">
+              <li>Аюулгүй байдлын стандарт</li>
+              <li>Том захиалгыг хүлээн авна</li>
+              <li>Хурдан суурилуулалт</li>
+            </ul>
+          </div>
+          <div class="service-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-num">03</div>
+          <div class="service-content">
+            <h3>Засвар ба Сэлбэг</h3>
+            <p>Хуучин хашааны засвар, нэмэлт хэсэг суурилуулах болон дэмжих үйлчилгээ.</p>
+            <ul class="service-tags">
+              <li>Хурдан хугацаанд</li>
+              <li>Өрсөлдөхүйц үнэ</li>
+              <li>Баталгаат ажил</li>
+            </ul>
+          </div>
+          <div class="service-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS / WHY US -->
+  <section class="process" id="about">
+    <div class="container">
+      <div class="process-inner">
+        <div class="process-text">
+          <div class="section-label">
+            <span class="label-line" aria-hidden="true"></span>
+            <span>Бидний тухай</span>
+          </div>
+          <h2>Яагаад биднийг сонгох вэ?</h2>
+          <p>Арав гаруй жилийн туршлагатай, зөвхөн чанарт найддаг баг. Бид зөвхөн хашаа хийхгүй — таны нутгийг найдвартай хамгаалах бүтцийг бүтээдэг.</p>
+          <div class="trust-items">
+            <div class="trust-item">
+              <svg class="trust-icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9l4 4 8-8" stroke="#B5541C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <div>
+                <strong>Зэрэглэлт материал</strong>
+                <p>Зөвхөн стандартад нийцсэн цемент болон бетон ашигладаг</p>
+              </div>
+            </div>
+            <div class="trust-item">
+              <svg class="trust-icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9l4 4 8-8" stroke="#B5541C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <div>
+                <strong>Мэргэжлийн баг</strong>
+                <p>10 гаруй жилийн туршлагатай инженер, ажилчид</p>
+              </div>
+            </div>
+            <div class="trust-item">
+              <svg class="trust-icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9l4 4 8-8" stroke="#B5541C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <div>
+                <strong>Хугацаандаа дуусгана</strong>
+                <p>Тохирсон цагийн хуваарийг чанд мөрдөнө</p>
+              </div>
+            </div>
+            <div class="trust-item">
+              <svg class="trust-icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9l4 4 8-8" stroke="#B5541C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <div>
+                <strong>Дараа төлбөрийн нөхцөл</strong>
+                <p>Ажил дуусгасны дараа төлбөр тооцох боломжтой</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="process-steps">
+          <div class="step">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h4>Хэмжилт ба зөвлөгөө</h4>
+              <p>Газар дээр нь очиж үнэгүй хэмжилт хийж, оновчтой зөвлөгөө өгнө</p>
+            </div>
+          </div>
+          <div class="step-connector" aria-hidden="true"></div>
+          <div class="step">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h4>Загвар ба төлөвлөлт</h4>
+              <p>Таны хүсэлт, газрын онцлогт нийцсэн загвар боловсруулна</p>
+            </div>
+          </div>
+          <div class="step-connector" aria-hidden="true"></div>
+          <div class="step">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h4>Суурилуулалт</h4>
+              <p>Мэргэжлийн багаар чанартай, цаг хуваарийн дагуу ажил гүйцэтгэнэ</p>
+            </div>
+          </div>
+          <div class="step-connector" aria-hidden="true"></div>
+          <div class="step">
+            <div class="step-num">04</div>
+            <div class="step-body">
+              <h4>Хүлээлгэн өгөх</h4>
+              <p>Ажлыг шалгаж, баталгаажуулан хүлээлгэн өгнө</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line" aria-hidden="true"></span>
+        <span>Галерей</span>
+      </div>
+      <div class="gallery-header">
+        <h2>Манай ажлын жишээ</h2>
+        <div class="gallery-filter">
+          <button class="filter-btn active" data-filter="all">Бүгд</button>
+          <button class="filter-btn" data-filter="residential">Орон сууц</button>
+          <button class="filter-btn" data-filter="commercial">Аж ахуй</button>
+        </div>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gitem gitem-tall" data-cat="residential">
+          <div class="gimg gi-1">
+            <div class="goverlay"><span>Орон сууцны хашаа · 2024</span></div>
+          </div>
+        </div>
+        <div class="gitem" data-cat="commercial">
+          <div class="gimg gi-2">
+            <div class="goverlay"><span>Аж ахуйн хашаа · 2024</span></div>
+          </div>
+        </div>
+        <div class="gitem" data-cat="residential">
+          <div class="gimg gi-3">
+            <div class="goverlay"><span>Орон сууцны хашаа · 2023</span></div>
+          </div>
+        </div>
+        <div class="gitem gitem-wide" data-cat="commercial">
+          <div class="gimg gi-4">
+            <div class="goverlay"><span>Аж ахуйн хашаа · 2023</span></div>
+          </div>
+        </div>
+        <div class="gitem" data-cat="residential">
+          <div class="gimg gi-5">
+            <div class="goverlay"><span>Тусгай загвар · 2024</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line" aria-hidden="true"></span>
+        <span>Үйлчлүүлэгчид</span>
+      </div>
+      <h2 class="testimonials-title">Тэд юу хэлдэг вэ?</h2>
+      <div class="testimonials-grid">
+        <div class="tcard">
+          <div class="tcard-stars" aria-label="5 одтой үнэлгээ">★★★★★</div>
+          <blockquote>"Маш чанартай ажил хийлээ. Хугацаандаа дуусгасан, үнэ нь боломжийн байсан. Дахиад захиална."</blockquote>
+          <div class="tcard-author">
+            <div class="tcard-avatar" aria-hidden="true">Б</div>
+            <div>
+              <strong>Б. Мөнхбаяр</strong>
+              <span>Улаанбаатар</span>
+            </div>
+          </div>
+        </div>
+        <div class="tcard tcard-accent">
+          <div class="tcard-stars" aria-label="5 одтой үнэлгээ">★★★★★</div>
+          <blockquote>"Манай компанийн хашааг хийлгэсэн. Мэргэжлийн хандлага, гоё загвар, бат бөх чанар. Маш сэтгэл хангалуун байна!"</blockquote>
+          <div class="tcard-author">
+            <div class="tcard-avatar" aria-hidden="true">Д</div>
+            <div>
+              <strong>Д. Оюунчимэг</strong>
+              <span>Дархан</span>
+            </div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="tcard-stars" aria-label="5 одтой үнэлгээ">★★★★★</div>
+          <blockquote>"Үнийн санал авахаас эхлээд ажил дуустал маш сайн харилцаатай байсан. Найзуудад санал болгоно."</blockquote>
+          <div class="tcard-author">
+            <div class="tcard-avatar" aria-hidden="true">Г</div>
+            <div>
+              <strong>Г. Батбаяр</strong>
+              <span>Эрдэнэт</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left">
+          <div class="section-label">
+            <span class="label-line" aria-hidden="true"></span>
+            <span>Холбоо барих</span>
+          </div>
+          <h2>Үнийн санал авах</h2>
+          <p>Маягтыг бөглөж бидэнтэй холбогдоорой. 24 цагийн дотор холбогдох болно.</p>
+          <div class="contact-list">
+            <a href="tel:+97600000000" class="contact-row">
+              <div class="contact-icon-wrap" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3.5 3h3l1.5 3.5L6.5 8a10 10 0 0 0 3 3l1.5-1.5L14.5 11v3c0 .83-.67 1.5-1.5 1.5A12.5 12.5 0 0 1 2 3.5 1.5 1.5 0 0 1 3.5 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <span class="contact-row-label">Утас</span>
+                <span class="contact-row-val">+976 XXXX XXXX</span>
+              </div>
+            </a>
+            <a href="mailto:info@example.mn" class="contact-row">
+              <div class="contact-icon-wrap" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="4" width="14" height="10" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M2 5l7 5 7-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <span class="contact-row-label">И-мэйл</span>
+                <span class="contact-row-val">info@example.mn</span>
+              </div>
+            </a>
+            <div class="contact-row">
+              <div class="contact-icon-wrap" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 2a5 5 0 0 1 5 5c0 3.5-5 9-5 9S4 10.5 4 7a5 5 0 0 1 5-5z" stroke="currentColor" stroke-width="1.4"/><circle cx="9" cy="7" r="1.5" stroke="currentColor" stroke-width="1.4"/></svg>
+              </div>
+              <div>
+                <span class="contact-row-label">Хаяг</span>
+                <span class="contact-row-val">[Хот, Дүүрэг, Хороо]</span>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon-wrap" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.4"/><path d="M9 5v4l2.5 2.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <span class="contact-row-label">Ажлын цаг</span>
+                <span class="contact-row-val">Дав–Бям · 09:00–18:00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- TODO: Replace YOUR_FORM_ID with your Formspree form ID -->
+        <!-- Get it free at formspree.io → New Form → copy the ID -->
+        <form class="contact-form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Нэр <span aria-hidden="true">*</span></label>
+              <input id="fname" type="text" placeholder="Таны нэр" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="fphone">Утасны дугаар <span aria-hidden="true">*</span></label>
+              <input id="fphone" type="tel" placeholder="+976 XXXX XXXX" required autocomplete="tel" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="femail">И-мэйл</label>
+            <input id="femail" type="email" placeholder="email@example.mn" autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="fservice">Үйлчилгээний төрөл <span aria-hidden="true">*</span></label>
+            <select id="fservice" required>
+              <option value="">Сонгоно уу...</option>
+              <option>Орон сууцны хашаа</option>
+              <option>Аж ахуйн хашаа</option>
+              <option>Засвар ба Сэлбэг</option>
+              <option>Бусад</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Дэлгэрэнгүй мэдээлэл</label>
+            <textarea id="fmessage" placeholder="Хашааны хэмжээ, байршил болон бусад мэдээллийг бичнэ үү..." rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <span class="btn-text">Илгээх</span>
+            <svg class="btn-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess" role="alert" aria-live="polite">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9l4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Таны мэдээлэл амжилттай илгээгдлээ. Бид тантай удахгүй холбогдох болно!
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="map-section">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line" aria-hidden="true"></span>
+        <span>Байршил</span>
+      </div>
+      <h2 class="map-title">Бидний байршил</h2>
+    </div>
+    <div class="map-wrap">
+      <!-- TODO: Replace src with your real Google Maps embed URL -->
+      <!-- To get it: Google Maps → search your address → Share → Embed a map → copy the src -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d171252.32582848356!2d106.6583867!3d47.9184676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5d969173ee47b1c3%3A0x11809d45b03b5f51!2sUlaanbaatar%2C%20Mongolia!5e0!3m2!1sen!2s!4v1700000000000"
+        width="100%"
+        height="420"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Манай байршил"
+        aria-label="Google Maps дээрх манай байршил">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+              <rect x="1" y="1" width="8" height="8" rx="1" fill="currentColor" opacity="0.9"/>
+              <rect x="13" y="1" width="8" height="8" rx="1" fill="currentColor" opacity="0.5"/>
+              <rect x="1" y="13" width="8" height="8" rx="1" fill="currentColor" opacity="0.5"/>
+              <rect x="13" y="13" width="8" height="8" rx="1" fill="currentColor" opacity="0.9"/>
+            </svg>
+            <span>[Компанийн нэр]</span>
+          </a>
+          <p>Таны итгэлт бетон хашааны мэргэжилтэн. Чанар, найдвар, туршлага.</p>
+          <div class="footer-social">
+            <!-- TODO: Replace [YOUR_PAGE] with your Facebook page name -->
+            <a href="https://facebook.com/[YOUR_PAGE]" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook хуудас">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M14 8a6 6 0 1 0-6.938 5.928V10.06H5.5V8h1.563V6.688C7.063 5.137 7.957 4.25 9.365 4.25c.675 0 1.385.12 1.385.12V5.8h-.78c-.768 0-1.008.477-1.008.968V8H10.7l-.281 2.063H8.963v3.865A6 6 0 0 0 14 8z" fill="currentColor"/></svg>
+            </a>
+            <a href="sms:+97600000000?body=Сайн байна уу, үнийн санал авмаар байна." class="social-btn" aria-label="SMS илгээх">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 3a1.5 1.5 0 0 1 1.5-1.5h9A1.5 1.5 0 0 1 14 3v7a1.5 1.5 0 0 1-1.5 1.5H5L2 14V3z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="tel:+97600000000" class="social-btn" aria-label="Утасдах">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 2.5h2.5l1 3-1.5 1a8 8 0 0 0 3.5 3.5l1-1.5 3 1V12a1 1 0 0 1-1 1A11 11 0 0 1 2 3a1 1 0 0 1 1-1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <div class="footer-col">
+            <h4>Холбоос</h4>
+            <ul>
+              <li><a href="#services">Үйлчилгээ</a></li>
+              <li><a href="#gallery">Галерей</a></li>
+              <li><a href="#about">Бидний тухай</a></li>
+              <li><a href="#contact">Холбоо барих</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Үйлчилгээ</h4>
+            <ul>
+              <li><a href="#services">Орон сууцны хашаа</a></li>
+              <li><a href="#services">Аж ахуйн хашаа</a></li>
+              <li><a href="#services">Засвар ба Сэлбэг</a></li>
+              <li><a href="#contact">Үнийн санал авах</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Холбоо барих</h4>
+            <ul>
+              <li><a href="tel:+97600000000">+976 XXXX XXXX</a></li>
+              <li><a href="mailto:info@example.mn">info@example.mn</a></li>
+              <li>[Хот, Дүүрэг]</li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 [Компанийн нэр]. Бүх эрх хуулиар хамгаалагдсан.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING CONTACT BAR -->
+  <div class="float-bar" id="floatBar" aria-label="Шуурхай холбоо барих">
+    <a href="tel:+97600000000" class="float-btn float-call" aria-label="Утасдах">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 3h3.5l1.5 4-2 1.5a11 11 0 0 0 4.5 4.5L13 11l4 1.5V16a1.5 1.5 0 0 1-1.5 1.5A14 14 0 0 1 2.5 4 1.5 1.5 0 0 1 4 2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Залгах</span>
+    </a>
+    <a href="sms:+97600000000?body=Сайн байна уу, үнийн санал авмаар байна." class="float-btn float-sms" aria-label="SMS илгээх">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M2 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6l-4 3V4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 8h8M6 11h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>SMS</span>
+    </a>
+    <a href="https://facebook.com/[YOUR_PAGE]" target="_blank" rel="noopener noreferrer" class="float-btn float-fb" aria-label="Facebook хуудас">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M18 10a8 8 0 1 0-9.25 7.903V12.75H6.75V10h2V8.25C8.75 6.18 9.944 5 11.85 5c.9 0 1.9.162 1.9.162V7.1h-1.07c-1.055 0-1.38.655-1.38 1.328V10h2.35l-.375 2.75H11.3v5.153A8 8 0 0 0 18 10z" fill="currentColor"/></svg>
+      <span>Facebook</span>
+    </a>
+    <a href="#contact" class="float-btn float-quote" aria-label="Үнийн санал авах">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10h14M13 6l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Үнийн санал</span>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
