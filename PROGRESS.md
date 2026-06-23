@@ -47,14 +47,21 @@ Files: `index.html`, `styles.css`, `script.js`, `qr.html`
 ## TODO — You Need To Do
 
 ### High Priority
-- [ ] **Business name** — search `[Компанийн нэр]` in index.html, replace everywhere
-- [ ] **Phone number** — search `+97600000000` and `XXXX XXXX`, replace with real number
+- [x] **Business name** — set to **ХАШ ФЭНС** everywhere (index.html, qr.html)
+- [x] **Phone number** — set to **+976 9945 8381** (99458381) everywhere
+- [x] **Logo** — `logo.jpg` wired into navbar + footer
+- [x] **Real photos** — fence1–4.jpg wired into the gallery
+- [x] **Videos** — fence_vedio1/2.mp4 added in a new "Видео" section
 - [ ] **Email** — search `info@example.mn`, replace with real email
 - [ ] **Address** — search `[Хот, Дүүрэг, Хороо]`, replace with real address
 - [ ] **Facebook page** — search `[YOUR_PAGE]`, replace with real Facebook page name (e.g. `YourPageName`)
 - [ ] **Formspree** — go to formspree.io → free account → new form → copy ID → replace `YOUR_FORM_ID` in index.html
 - [ ] **Google Maps** — go to Google Maps → find your address → Share → Embed a map → copy the `src` URL → replace in index.html
-- [ ] **Real photos** — add photos to `C:\Users\galaa\desktop\muuduu_web\` folder, tell Claude to wire them into the gallery
+
+### Content to fill later (placeholders are live now)
+- [ ] **Product specs** (Бүтээгдэхүүн section) — replace `[X.X м]`, `[X см]`, материал, эдэлгээ with real values
+- [ ] **Promise copy** (Бидний амлалт section) — confirm the 6 promises are accurate (e.g. warranty length, payment terms); edit any that don't fit
+- [ ] **Prices** — decide product sets + prices, then Claude builds a pricing section
 
 ### After Publishing
 - [ ] **QR code** — open `qr.html` → paste your GitHub Pages URL → download QR image → print it
