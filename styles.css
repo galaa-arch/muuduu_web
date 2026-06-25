@@ -252,7 +252,7 @@ img { max-width: 100%; display: block; }
   margin: 0 auto;
   padding: 40px 24px 48px;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 48px;
   align-items: center;
   width: 100%;
@@ -331,94 +331,6 @@ img { max-width: 100%; display: block; }
 }
 
 /* Fence visual */
-.hero-right {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 32px 0;
-}
-
-.fence-visual {
-  position: relative;
-  width: 100%;
-  max-width: 440px;
-}
-
-.fence-panels {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  border-radius: 4px;
-  overflow: hidden;
-  box-shadow: var(--shadow-lg);
-}
-
-.panel {
-  height: 56px;
-  position: relative;
-  overflow: hidden;
-}
-
-.panel-gap {
-  height: 6px;
-  background: var(--formwork);
-  position: relative;
-}
-
-.panel-gap::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: repeating-linear-gradient(
-    90deg,
-    transparent 0px, transparent 18px,
-    rgba(255,255,255,0.04) 18px, rgba(255,255,255,0.04) 20px
-  );
-}
-
-.panel-1 { background: linear-gradient(180deg, #CAC3BB 0%, #B8B0A6 100%); }
-.panel-2 { background: linear-gradient(180deg, #C4BDB5 0%, #B0A99F 100%); }
-.panel-3 { background: linear-gradient(180deg, #BFBAB2 0%, #ACA59B 100%); }
-.panel-4 { background: linear-gradient(180deg, #C9C2BA 0%, #B6AFA5 100%); }
-
-.panel::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: repeating-linear-gradient(
-    90deg,
-    transparent 0px, transparent 22px,
-    rgba(0,0,0,0.04) 22px, rgba(0,0,0,0.04) 24px
-  );
-}
-
-.panel::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0; right: 0;
-  height: 1px;
-  background: rgba(0,0,0,0.1);
-}
-
-.fence-post {
-  position: absolute;
-  top: -8px; bottom: -8px;
-  width: 18px;
-  background: var(--formwork);
-  border-radius: 3px;
-  z-index: 2;
-  box-shadow: 2px 0 8px rgba(0,0,0,0.2);
-}
-.fence-post-left { left: -9px; }
-.fence-post-right { right: -9px; }
-
-.fence-shadow {
-  height: 12px;
-  background: linear-gradient(to bottom, rgba(28,23,20,0.12), transparent);
-  margin-top: 0;
-}
-
 /* Stats bar */
 .hero-stats {
   position: relative;
@@ -1427,8 +1339,7 @@ img { max-width: 100%; display: block; }
   }
 
   /* Hero */
-  .hero-container { grid-template-columns: 1fr; gap: 0; }
-  .hero-right { display: none; }
+  .hero-container { gap: 0; }
 
   /* Stats */
   .stat-item { padding: 0 32px; }
