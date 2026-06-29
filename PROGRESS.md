@@ -1,121 +1,103 @@
-# Бетон Хашаа — Website Progress
+# Solaranlagen — Website Progress
 
 ## Project Overview
-Website for a concrete fence business. Built with plain HTML + CSS + JS (no frameworks).
-All content is in **Mongolian language**.
+Bilingual (Mongolian + English) marketing website for **Solaranlagen**, a company that
+designs and installs **solar energy systems** for homes and larger buildings.
+Built with plain HTML + CSS + JS (no frameworks, no build step).
+
 Files: `index.html`, `styles.css`, `script.js`, `qr.html`
+
+> This replaced an earlier concrete-fence site (ХАШ ФЭНС). The fence version still
+> lives in git history on `master` and earlier commits.
 
 ---
 
-## What We Built
+## What's Built
 
 ### Design System
-- Palette derived from concrete materials: warm off-white base (`#F5F0EA`), near-black (`#1C1714`), rebar rust accent (`#B5541C`)
-- Fonts: `Barlow Condensed` (display/headings) + `DM Sans` (body) + `DM Mono` (labels/stats)
-- Light theme — distinctive for a construction business
+- **Premium solar palette**: deep navy (`#0A1830`) dark sections + a warm solar
+  amber/gold gradient accent (`#FFC24B → #FF8A00`), on a cool off-white base (`#F6F8FB`)
+- **Fonts**: `Manrope` (display/headings) + `Inter` (body) — both support Cyrillic + Latin
+- Glassmorphism hero, gradient text, soft premium shadows, scroll-reveal animations
+
+### Bilingual (MN / EN)
+- Language toggle (МН / EN) in the navbar
+- All copy lives in the `I18N` dictionary in `script.js` (keys via `data-i18n` /
+  `data-i18n-ph` attributes in the HTML)
+- Choice is saved in `localStorage` — remembers the visitor's language
+- Default language: **Mongolian**
 
 ### Sections (index.html)
-- **Navbar** — fixed, scrolls sticky, hamburger dropdown on small screens
-- **Hero** — large stencil-style headline, stats bar (500+ projects, 10+ years, 100% quality)
-- **Services** — 3 cards: Орон сууцны хашаа, Аж ахуйн хашаа, Засвар & Сэлбэг
-- **About / Process** — trust points + 4-step process
-- **Gallery** — filterable grid (Бүгд / Орон сууц / Аж ахуй)
+- **Navbar** — fixed, turns to glass on scroll, language toggle, hamburger on mobile
+- **Hero** — headline, animated "live production" glass panel, stats bar (capacity, projects, years, warranty)
+- **Benefits** — 6 cards: why go solar
+- **Solutions** — 4 cards: Residential, Large-building (featured), Battery storage, Monitoring & service
+- **Process** — 4 steps: survey → design & quote → installation → activation
+- **System** — spec sheet (panel, efficiency, inverter, battery, warranty, monitoring)
+- **Projects** — gallery grid (CSS-rendered solar-panel artwork, no photos yet)
+- **Savings band** — payback/savings figures + CTA
 - **Testimonials** — 3 customer cards
-- **Contact** — contact info + quote request form
-- **Google Maps embed** — placeholder, needs real address
-- **Footer** — links, social buttons (Facebook, SMS, Phone)
-- **Floating contact bar** — pinned bottom bar with Call / SMS / Facebook / Quote buttons
+- **FAQ** — 5-item accordion
+- **Contact** — info + quote form (Formspree)
+- **Footer** + **floating contact bar** (Call / SMS / Facebook / Quote)
 
 ### Pages
 - `index.html` — main site
-- `qr.html` — QR code generator (paste published URL → download QR image)
+- `qr.html` — QR code generator (paste your published URL → download a printable QR)
 
 ### Features
-- Responsive: works on all screen sizes (360px → desktop)
-- Hamburger menu opens as small dropdown (not fullscreen)
-- Contact form wired to Formspree (real email delivery)
-- `tel:` links → opens phone dialer on mobile
-- `sms:` links → opens SMS app with pre-filled message
-- `mailto:` links → opens email app
-- Facebook page link (placeholder)
-- Floating bar hides when contact section is visible
-- Scroll reveal animations
-- Reduced motion respected
+- Fully responsive (360px → desktop)
+- Form wired to Formspree (falls back to a simulated success in dev)
+- `tel:` / `sms:` / `mailto:` links, FAQ accordion, active-nav highlight
+- Reduced-motion respected
 
 ---
 
-## TODO — You Need To Do
+## TODO — You Need To Fill In
 
-### High Priority
-- [x] **Business name** — set to **ХАШ ФЭНС** everywhere (index.html, qr.html)
-- [x] **Phone number** — set to **+976 9945 8381** (99458381) everywhere
-- [x] **Logo** — `logo.jpg` wired into navbar + footer
-- [x] **Real photos** — fence1–4.jpg wired into the gallery
-- [x] **Videos** — fence_vedio1/2.mp4 added in a new "Видео" section
-- [ ] **Email** — search `info@example.mn`, replace with real email
-- [ ] **Address** — search `[Хот, Дүүрэг, Хороо]`, replace with real address
-- [ ] **Facebook page** — search `[YOUR_PAGE]`, replace with real Facebook page name (e.g. `YourPageName`)
-- [ ] **Formspree** — go to formspree.io → free account → new form → copy ID → replace `YOUR_FORM_ID` in index.html
-- [ ] **Google Maps** — go to Google Maps → find your address → Share → Embed a map → copy the `src` URL → replace in index.html
+### High priority (real business info)
+- [ ] **Phone** — replace `+97600000000` everywhere with the real number
+- [ ] **Email** — replace `info@solaranlagen.mn` with the real email
+- [ ] **Address** — replace `[Хот, Дүүрэг, Хороо]` / `[City, District, Khoroo]`
+      (these come from the i18n keys `contact_address_v` in `script.js`, plus the
+      footer line in `index.html`)
+- [ ] **Facebook** — replace `[YOUR_PAGE]` with the real Facebook page name
+- [ ] **Instagram** — replace `[YOUR_INSTAGRAM]` with the real handle
+- [ ] **Formspree** — create a free form at formspree.io → copy the ID →
+      replace `YOUR_FORM_ID` in `index.html`
 
-### Content to fill later (placeholders are live now)
-- [ ] **Product specs** (Бүтээгдэхүүн section) — replace `[X.X м]`, `[X см]`, материал, эдэлгээ with real values
-- [ ] **Promise copy** (Бидний амлалт section) — confirm the 6 promises are accurate (e.g. warranty length, payment terms); edit any that don't fit
-- [ ] **Prices** — decide product sets + prices, then Claude builds a pricing section
+### Content to confirm (placeholders are live now)
+- [ ] **Stats** — confirm/adjust hero numbers (1.2 MW+, 350+ projects, 12+ years, 25-yr warranty)
+- [ ] **System specs** — confirm panel wattage, efficiency, inverter/battery details
+- [ ] **Projects** — swap in real project photos once available (currently CSS artwork)
+- [ ] **Testimonials** — replace with real customer quotes/names
 
-### After Publishing
-- [ ] **QR code** — open `qr.html` → paste your GitHub Pages URL → download QR image → print it
-
----
-
-## TODO — Claude Will Do
-
-- [ ] Wire real photos into the gallery once you drop them in the folder
-- [ ] Publish to GitHub Pages (step-by-step when ready)
-- [ ] Update QR code page with real published URL
+### After publishing
+- [ ] **QR code** — open `qr.html` → paste your published URL → download → print
 
 ---
 
 ## How to Publish (GitHub Pages)
-
-1. Go to github.com → create free account
-2. Create new repository → name it `muuduu_web` → public
-3. Upload all files from `C:\Users\galaa\desktop\muuduu_web\`
-4. Go to Settings → Pages → Source: main branch → Save
-5. Your site will be live at: `https://YOURUSERNAME.github.io/muuduu_web`
-6. Open `qr.html` → paste that URL → download QR code
+1. Push this branch / merge to `master`
+2. GitHub repo → Settings → Pages → Source: branch → Save
+3. Site goes live at `https://YOURUSERNAME.github.io/muuduu_web`
+4. Open `qr.html` → paste that URL → download the QR code
 
 ---
 
-## Ideas to Scale the Business
+## Where to Edit Text
+All visible text is in **`script.js`** inside the `I18N` object:
+- `I18N.mn` — Mongolian strings
+- `I18N.en` — English strings
 
-### Short Term
-- Add WhatsApp button to floating bar (very popular in Mongolia)
-- Add before/after photos in gallery — most persuasive content for fence business
-- Add rough price range ("Үнэ: X,XXX,XXX₮-аас эхлэн") to build trust
-
-### Medium Term
-- Create Google Business Profile (free) — shows up in local search
-- Link Facebook page — Mongolians heavily use Facebook
-- Add more real customer photos with permission
-
-### Long Term
-- Price calculator — customer inputs meters, gets rough estimate instantly
-- Blog posts — "Бетон хашааны үнэ хэд вэ?" etc. for Google traffic
-- Custom domain — e.g. `betонхашаа.mn` looks far more professional
-- Online quote system with notifications
+Find the key (e.g. `hero_title_2`), edit both languages, save. The matching element
+in `index.html` carries `data-i18n="hero_title_2"`.
 
 ---
 
-## Quick Reference — Key Placeholders to Replace
-
-| Placeholder | What it is | Where |
-|---|---|---|
-| `[Компанийн нэр]` | Business name | index.html, qr.html |
-| `+97600000000` | Phone number | index.html |
-| `XXXX XXXX` | Phone display text | index.html |
-| `info@example.mn` | Email address | index.html |
-| `[Хот, Дүүрэг, Хороо]` | Physical address | index.html |
-| `[YOUR_PAGE]` | Facebook page name | index.html |
-| `YOUR_FORM_ID` | Formspree form ID | index.html |
-| Google Maps `src` | Map embed URL | index.html (map section) |
+## Ideas to Scale
+- Add a real savings calculator (input kWh/month → estimated yearly savings)
+- Add real installation photos + before/after to the Projects section
+- Add a blog ("Нарны систем хэдэн жилд хөрөнгөө нөхдөг вэ?") for search traffic
+- Google Business Profile + Facebook page for local discovery
+- Custom domain (e.g. `solaranlagen.mn`)
