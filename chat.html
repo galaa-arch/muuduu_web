@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#1C1714" />
+  <title>Team Chat — ХАШ ФЭНС</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="chat-styles.css" />
+</head>
+<body>
+
+  <!-- ===== Login screen ===== -->
+  <div id="loginScreen" class="login-screen">
+    <form id="loginForm" class="login-card">
+      <div class="login-logo">HF</div>
+      <h1>Team Chat</h1>
+      <p class="login-sub">Enter your name to join your team's chat.</p>
+      <input id="nameInput" type="text" placeholder="Your name" maxlength="24" autocomplete="off" required />
+      <label class="color-picker">
+        <span>Pick your color</span>
+        <div id="colorRow" class="color-row"></div>
+      </label>
+      <button type="submit" class="btn-primary">Join chat</button>
+      <p id="demoNote" class="demo-note" hidden>
+        ⚠️ Running in <b>demo mode</b> — messages stay only on this device.
+        Add your Firebase keys (see CHAT_SETUP.md) to chat with your team.
+      </p>
+    </form>
+  </div>
+
+  <!-- ===== Chat app ===== -->
+  <div id="app" class="app" hidden>
+
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-head">
+        <div class="brand">
+          <div class="brand-logo">HF</div>
+          <div>
+            <div class="brand-name">Team Chat</div>
+            <div class="brand-tag">ХАШ ФЭНС</div>
+          </div>
+        </div>
+        <button id="closeSidebar" class="icon-btn only-mobile" aria-label="Close menu">✕</button>
+      </div>
+
+      <div class="side-section">
+        <div class="side-title">
+          <span>Channels</span>
+          <button id="addChannelBtn" class="mini-btn" aria-label="New channel">＋</button>
+        </div>
+        <ul id="channelList" class="channel-list"></ul>
+      </div>
+
+      <div class="side-section presence-section">
+        <div class="side-title"><span>Online</span> <span id="onlineCount" class="count">0</span></div>
+        <ul id="onlineList" class="online-list"></ul>
+      </div>
+
+      <div class="side-foot">
+        <div id="meAvatar" class="avatar sm"></div>
+        <div class="me-name" id="meName">You</div>
+        <button id="logoutBtn" class="mini-btn" title="Leave chat">⎋</button>
+      </div>
+    </aside>
+    <div id="sidebarBackdrop" class="sidebar-backdrop"></div>
+
+    <!-- Main -->
+    <main class="main">
+      <header class="chat-head">
+        <button id="openSidebar" class="icon-btn only-mobile" aria-label="Menu">☰</button>
+        <div class="chat-head-title">
+          <span class="hash">#</span><span id="currentChannel">general</span>
+        </div>
+        <div id="connState" class="conn-state">connecting…</div>
+      </header>
+
+      <div id="messages" class="messages">
+        <div class="empty-hint">No messages yet — say hi 👋</div>
+      </div>
+
+      <div id="typingIndicator" class="typing-indicator"></div>
+
+      <form id="composer" class="composer">
+        <button type="button" id="attachBtn" class="icon-btn" aria-label="Attach image" title="Send image">📎</button>
+        <input type="file" id="imageInput" accept="image/*" hidden />
+        <textarea id="msgInput" placeholder="Message #general" rows="1" maxlength="2000"></textarea>
+        <button type="submit" id="sendBtn" class="icon-btn send" aria-label="Send">➤</button>
+      </form>
+      <div id="uploadBar" class="upload-bar" hidden>Uploading image…</div>
+    </main>
+  </div>
+
+  <!-- New channel modal -->
+  <div id="channelModal" class="modal" hidden>
+    <form class="modal-card" id="channelForm">
+      <h3>New channel</h3>
+      <input id="channelNameInput" type="text" placeholder="e.g. design, orders, site-photos" maxlength="30" autocomplete="off" required />
+      <div class="modal-actions">
+        <button type="button" class="btn-ghost" id="cancelChannel">Cancel</button>
+        <button type="submit" class="btn-primary">Create</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Image lightbox -->
+  <div id="lightbox" class="lightbox" hidden>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script type="module" src="chat.js"></script>
+</body>
+</html>
